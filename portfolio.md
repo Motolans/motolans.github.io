@@ -13,7 +13,7 @@ Welcome to my work. I specialize in **data journalism, analysis, and system desi
 
 <h2 class="section-header"><span class="material-symbols-outlined" style="color: #1e3a8a;">flare</span> Featured Work</h2>
 
-### <span class="material-symbols-outlined" style="color: #1e3a8a;">nuclear_fuel</span> Data Journalism: New York's Nuclear Ambitions
+### <span class="material-symbols-outlined" style="color: #1e3a8a;">charger</span> Data Journalism: New York's Nuclear Ambitions
 **Role:** Independent Data Journalist  
 **Skills:** Data extraction, Datawrapper, policy analysis, writing  
 [→ Read on Substack](https://motolans.substack.com/p/going-nuclear) | [→ Learn More](/portfolio/going-nuclear/)
