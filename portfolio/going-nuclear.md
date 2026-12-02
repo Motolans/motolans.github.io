@@ -68,7 +68,7 @@ New York's nuclear energy policy is being written in regulatory filings, NYSERDA
 <h2 class="section-header"><span class="material-symbols-outlined" style="color: #1e3a8a;">link</span> Links & Installments</h2>
 
 - [Installment 1: The Grid Case for Nuclear](https://motolans.substack.com/p/going-nuclear) — Indian Point's legacy, NY's energy mix, and why renewables alone may not close the gap
-- [Installment 2: The Financial Dilemma](https://motolans.substack.com/p/going-nuclear-part-2) — NYSERDA's subsidy scenarios, SMR vs. LLWR cost structures, and lessons from Vogtle and Shoreham
+- [Installment 2: The Financial Dilemma](https://motolans.substack.com/p/why-does-nuclear-power-need-state) — NYSERDA's subsidy scenarios, SMR vs. LLWR cost structures, and lessons from Vogtle and Shoreham
 
 *Series ongoing. Additional installments in development.*
 
@@ -76,4 +76,4 @@ New York's nuclear energy policy is being written in regulatory filings, NYSERDA
 
 <h2 class="section-header"><span class="material-symbols-outlined" style="color: #1e3a8a;">psychology</span> Notes / Reflections</h2>
 
-The core challenge was making financial modeling legible without dumbing it down. NYSERDA's Options Paper runs to dozens of pages of scenario tables — the work was deciding which numbers told the actual story and which were noise. The SMR finding was the most counterintuitive: despite being marketed as the affordable alternative, the per-GW cost data suggested otherwise, at least at current deployment scales. That kind of finding is only visible if you build the comparison yourself rather than taking the narrative at face value.
+The core challenge was making financial modeling legible without dumbing it down. NYSERDA's Options Paper runs to dozens of pages of scenario tables — the work was deciding which numbers told the actual story and which were noise. The SMR finding was the most counterintuitive: despite being marketed as the affordable alternative, the per-GW cost data suggested otherwise, at least at current deployment scales. They may, as the paper suggests as a possibility, offer some upfront advantages on the revenue-raising side, but they are a very costly path to 5 GW.
